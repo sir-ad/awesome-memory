@@ -48,6 +48,7 @@ Evaluate a system against all three dimensions. A large context window is not, b
 ### Identity and personal memory
 
 - [Honcho](https://github.com/plastic-labs/honcho) - User-modeling and identity layer for applications that need persistent representations of people.
+- [MemoryRouter](https://memoryrouter.ai) - Hosted personal memory across AI tools: one vault shared by ChatGPT, Claude, Codex, Cursor, and other MCP clients, recalled by meaning or by date window.
 - [Second Me](https://github.com/mindverse/Second-Me) - Personal AI project built around a persistent model of a user's information and preferences.
 
 ### Retrieval frameworks
