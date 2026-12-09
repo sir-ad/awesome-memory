@@ -7,7 +7,7 @@
       "label": "Core map",
       "domain": "Cross-disciplinary",
       "sourcePath": "README.md",
-      "count": 80
+      "count": 81
     },
     {
       "key": "open-source-tools",
@@ -57,9 +57,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 61,
+          "line": 62,
           "section": "Surveys and landmark papers › Surveys and taxonomies",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L61"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L62"
         },
         {
           "path": "papers/agentic-memory/README.md",
@@ -93,9 +93,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 82,
+          "line": 83,
           "section": "Surveys and landmark papers › Landmark papers",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L82"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L83"
         },
         {
           "path": "papers/agentic-memory/README.md",
@@ -123,9 +123,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 115,
+          "line": 116,
           "section": "Cognitive architectures and biological memory › Cognitive architectures",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L115"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L116"
         }
       ],
       "id": "act-r-29366506"
@@ -339,9 +339,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 123,
+          "line": 124,
           "section": "Cognitive architectures and biological memory › Biological and psychological foundations",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L123"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L124"
         }
       ],
       "id": "atkinson-shiffrin-memory-model-713c35a6"
@@ -357,9 +357,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 70,
+          "line": 71,
           "section": "Surveys and landmark papers › Landmark papers",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L70"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L71"
         },
         {
           "path": "papers/llm-memory/README.md",
@@ -507,9 +507,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 124,
+          "line": 125,
           "section": "Cognitive architectures and biological memory › Biological and psychological foundations",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L124"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L125"
         }
       ],
       "id": "baddeley-s-model-of-working-memory-39de0413"
@@ -525,9 +525,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 98,
+          "line": 99,
           "section": "Evaluation benchmarks › Long-context retrieval and reasoning",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L98"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L99"
         }
       ],
       "id": "beam-32585f79"
@@ -543,9 +543,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 162,
+          "line": 163,
           "section": "Courses and reference material › Reference material",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L162"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L163"
         },
         {
           "path": "papers/brain-memory/README.md",
@@ -657,9 +657,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 154,
+          "line": 155,
           "section": "Courses and reference material › Courses",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L154"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L155"
         }
       ],
       "id": "building-and-evaluating-advanced-rag-a2e28577"
@@ -675,9 +675,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 160,
+          "line": 161,
           "section": "Courses and reference material › Reference material",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L160"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L161"
         }
       ],
       "id": "building-llm-applications-for-production-122afe24"
@@ -711,9 +711,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 133,
+          "line": 134,
           "section": "Storage and retrieval infrastructure › Vector retrieval",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L133"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L134"
         }
       ],
       "id": "chroma-6f70aa6d"
@@ -747,9 +747,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 118,
+          "line": 119,
           "section": "Cognitive architectures and biological memory › Cognitive architectures",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L118"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L119"
         }
       ],
       "id": "clarion-dd227a86"
@@ -825,9 +825,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 66,
+          "line": 67,
           "section": "Surveys and landmark papers › Surveys and taxonomies",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L66"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L67"
         }
       ],
       "id": "cognitive-architectures-for-language-agents-40e8a180"
@@ -861,9 +861,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 153,
+          "line": 154,
           "section": "Courses and reference material › Courses",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L153"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L154"
         }
       ],
       "id": "computational-neuroscience-4c00ce9d"
@@ -1011,9 +1011,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 64,
+          "line": 65,
           "section": "Surveys and landmark papers › Surveys and taxonomies",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L64"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L65"
         }
       ],
       "id": "externalization-in-llm-agents-09932637"
@@ -1029,9 +1029,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 138,
+          "line": 139,
           "section": "Storage and retrieval infrastructure › Vector retrieval",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L138"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L139"
         },
         {
           "path": "apps/open-source/README.md",
@@ -1053,9 +1053,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 145,
+          "line": 146,
           "section": "Storage and retrieval infrastructure › Graph retrieval",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L145"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L146"
         }
       ],
       "id": "falkordb-ef789c16"
@@ -1107,9 +1107,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 127,
+          "line": 128,
           "section": "Cognitive architectures and biological memory › Biological and psychological foundations",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L127"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L128"
         }
       ],
       "id": "forgetting-curve-03503e83"
@@ -1125,9 +1125,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 164,
+          "line": 165,
           "section": "Courses and reference material › Reference material",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L164"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L165"
         }
       ],
       "id": "forte-labs-1dbc4bc3"
@@ -1143,9 +1143,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 63,
+          "line": 64,
           "section": "Surveys and landmark papers › Surveys and taxonomies",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L63"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L64"
         }
       ],
       "id": "from-human-memory-to-ai-memory-b0d6bec1"
@@ -1161,9 +1161,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 169,
+          "line": 170,
           "section": "Workshops",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L169"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L170"
         }
       ],
       "id": "from-rag-to-long-term-memory-e0e0857b"
@@ -1221,9 +1221,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 74,
+          "line": 75,
           "section": "Surveys and landmark papers › Landmark papers",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L74"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L75"
         },
         {
           "path": "papers/agentic-memory/README.md",
@@ -1287,9 +1287,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 80,
+          "line": 81,
           "section": "Surveys and landmark papers › Landmark papers",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L80"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L81"
         },
         {
           "path": "papers/agentic-memory/README.md",
@@ -1311,9 +1311,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 143,
+          "line": 144,
           "section": "Storage and retrieval infrastructure › Graph retrieval",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L143"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L144"
         }
       ],
       "id": "graphrag-11848063"
@@ -1329,9 +1329,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 94,
+          "line": 95,
           "section": "Evaluation benchmarks › Conversational and agent memory",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L94"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L95"
         }
       ],
       "id": "halumem-7b9d0f17"
@@ -1347,9 +1347,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 102,
+          "line": 103,
           "section": "Evaluation benchmarks › Long-context retrieval and reasoning",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L102"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L103"
         },
         {
           "path": "papers/agentic-memory/README.md",
@@ -1431,9 +1431,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 126,
+          "line": 127,
           "section": "Cognitive architectures and biological memory › Biological and psychological foundations",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L126"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L127"
         }
       ],
       "id": "hippocampal-indexing-theory-b03409cf"
@@ -1449,9 +1449,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 79,
+          "line": 80,
           "section": "Surveys and landmark papers › Landmark papers",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L79"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L80"
         },
         {
           "path": "papers/agentic-memory/README.md",
@@ -1641,9 +1641,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 101,
+          "line": 102,
           "section": "Evaluation benchmarks › Long-context retrieval and reasoning",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L101"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L102"
         }
       ],
       "id": "infinitebench-ef4f16f3"
@@ -1659,9 +1659,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 155,
+          "line": 156,
           "section": "Courses and reference material › Courses",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L155"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L156"
         }
       ],
       "id": "introduction-to-langgraph-8c87a35b"
@@ -1713,9 +1713,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 168,
+          "line": 169,
           "section": "Workshops",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L168"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L169"
         }
       ],
       "id": "l2m2-aff4f869"
@@ -1989,9 +1989,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 117,
+          "line": 118,
           "section": "Cognitive architectures and biological memory › Cognitive architectures",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L117"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L118"
         }
       ],
       "id": "lida-4143ef00"
@@ -2007,9 +2007,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 55,
+          "line": 56,
           "section": "Agent memory systems › Retrieval frameworks",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L55"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L56"
         }
       ],
       "id": "llamaindex-e7f1aab3"
@@ -2025,9 +2025,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 159,
+          "line": 160,
           "section": "Courses and reference material › Reference material",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L159"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L160"
         },
         {
           "path": "papers/llm-memory/README.md",
@@ -2067,9 +2067,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 90,
+          "line": 91,
           "section": "Evaluation benchmarks › Conversational and agent memory",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L90"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L91"
         },
         {
           "path": "papers/agentic-memory/README.md",
@@ -2187,9 +2187,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 100,
+          "line": 101,
           "section": "Evaluation benchmarks › Long-context retrieval and reasoning",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L100"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L101"
         }
       ],
       "id": "longbench-v2-b48ba26d"
@@ -2229,9 +2229,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 89,
+          "line": 90,
           "section": "Evaluation benchmarks › Conversational and agent memory",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L89"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L90"
         },
         {
           "path": "papers/agentic-memory/README.md",
@@ -2301,9 +2301,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 107,
+          "line": 108,
           "section": "Evaluation benchmarks › Multimodal memory",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L107"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L108"
         }
       ],
       "id": "lvbench-cf0adfcf"
@@ -2319,9 +2319,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 83,
+          "line": 84,
           "section": "Surveys and landmark papers › Landmark papers",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L83"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L84"
         },
         {
           "path": "papers/agentic-memory/README.md",
@@ -2391,9 +2391,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 81,
+          "line": 82,
           "section": "Surveys and landmark papers › Landmark papers",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L81"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L82"
         },
         {
           "path": "papers/agentic-memory/README.md",
@@ -2553,9 +2553,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 78,
+          "line": 79,
           "section": "Surveys and landmark papers › Landmark papers",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L78"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L79"
         },
         {
           "path": "papers/agentic-memory/README.md",
@@ -2583,9 +2583,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 144,
+          "line": 145,
           "section": "Storage and retrieval infrastructure › Graph retrieval",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L144"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L145"
         }
       ],
       "id": "memgraph-779c3c2d"
@@ -2703,9 +2703,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 71,
+          "line": 72,
           "section": "Surveys and landmark papers › Landmark papers",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L71"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L72"
         },
         {
           "path": "apps/open-source/README.md",
@@ -2733,9 +2733,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 91,
+          "line": 92,
           "section": "Evaluation benchmarks › Conversational and agent memory",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L91"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L92"
         }
       ],
       "id": "memoryagentbench-e029c748"
@@ -2751,9 +2751,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 76,
+          "line": 77,
           "section": "Surveys and landmark papers › Landmark papers",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L76"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L77"
         },
         {
           "path": "papers/agentic-memory/README.md",
@@ -2781,9 +2781,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 93,
+          "line": 94,
           "section": "Evaluation benchmarks › Conversational and agent memory",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L93"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L94"
         }
       ],
       "id": "memorybench-9ac9517b"
@@ -2811,6 +2811,24 @@
         }
       ],
       "id": "memorybench-2de94909"
+    },
+    {
+      "name": "MemoryRouter",
+      "url": "https://memoryrouter.ai/",
+      "description": "Hosted personal memory across AI tools: one vault shared by ChatGPT, Claude, Codex, Cursor, and other MCP clients, recalled by meaning or by date window.",
+      "collection": "core-map",
+      "collectionLabel": "Core map",
+      "domain": "Cross-disciplinary",
+      "kind": "Project",
+      "locations": [
+        {
+          "path": "README.md",
+          "line": 51,
+          "section": "Agent memory systems › Identity and personal memory",
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L51"
+        }
+      ],
+      "id": "memoryrouter-bd0fdcf2"
     },
     {
       "name": "MemOS",
@@ -2913,9 +2931,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 136,
+          "line": 137,
           "section": "Storage and retrieval infrastructure › Vector retrieval",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L136"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L137"
         },
         {
           "path": "apps/open-source/README.md",
@@ -2955,9 +2973,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 152,
+          "line": 153,
           "section": "Courses and reference material › Courses",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L152"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L153"
         },
         {
           "path": "papers/brain-memory/README.md",
@@ -2979,9 +2997,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 151,
+          "line": 152,
           "section": "Courses and reference material › Courses",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L151"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L152"
         },
         {
           "path": "papers/brain-memory/README.md",
@@ -3057,9 +3075,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 142,
+          "line": 143,
           "section": "Storage and retrieval infrastructure › Graph retrieval",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L142"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L143"
         }
       ],
       "id": "neo4j-571ef2d9"
@@ -3153,9 +3171,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 99,
+          "line": 100,
           "section": "Evaluation benchmarks › Long-context retrieval and reasoning",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L99"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L100"
         }
       ],
       "id": "nolima-64f44c0c"
@@ -3357,9 +3375,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 116,
+          "line": 117,
           "section": "Cognitive architectures and biological memory › Cognitive architectures",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L116"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L117"
         }
       ],
       "id": "opencog-f8b1e5e5"
@@ -3429,9 +3447,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 92,
+          "line": 93,
           "section": "Evaluation benchmarks › Conversational and agent memory",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L92"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L93"
         }
       ],
       "id": "personamem-7832c269"
@@ -3447,9 +3465,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 137,
+          "line": 138,
           "section": "Storage and retrieval infrastructure › Vector retrieval",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L137"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L138"
         },
         {
           "path": "apps/open-source/README.md",
@@ -3585,9 +3603,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 134,
+          "line": 135,
           "section": "Storage and retrieval infrastructure › Vector retrieval",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L134"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L135"
         }
       ],
       "id": "qdrant-97340b55"
@@ -3771,9 +3789,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 75,
+          "line": 76,
           "section": "Surveys and landmark papers › Landmark papers",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L75"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L76"
         },
         {
           "path": "papers/agentic-memory/README.md",
@@ -3825,9 +3843,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 62,
+          "line": 63,
           "section": "Surveys and landmark papers › Surveys and taxonomies",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L62"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L63"
         }
       ],
       "id": "rethinking-memory-in-ai-7cfa7e3a"
@@ -3843,9 +3861,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 72,
+          "line": 73,
           "section": "Surveys and landmark papers › Landmark papers",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L72"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L73"
         },
         {
           "path": "papers/llm-memory/README.md",
@@ -3867,9 +3885,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 73,
+          "line": 74,
           "section": "Surveys and landmark papers › Landmark papers",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L73"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L74"
         },
         {
           "path": "papers/llm-memory/README.md",
@@ -3909,9 +3927,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 51,
+          "line": 52,
           "section": "Agent memory systems › Identity and personal memory",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L51"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L52"
         }
       ],
       "id": "second-me-cc5ae4dc"
@@ -3945,9 +3963,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 119,
+          "line": 120,
           "section": "Cognitive architectures and biological memory › Cognitive architectures",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L119"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L120"
         }
       ],
       "id": "sigma-dd0c4ba9"
@@ -3981,9 +3999,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 114,
+          "line": 115,
           "section": "Cognitive architectures and biological memory › Cognitive architectures",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L114"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L115"
         }
       ],
       "id": "soar-e32d613e"
@@ -4101,9 +4119,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 106,
+          "line": 107,
           "section": "Evaluation benchmarks › Multimodal memory",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L106"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L107"
         }
       ],
       "id": "teleego-ba318c3e"
@@ -4119,9 +4137,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 65,
+          "line": 66,
           "section": "Surveys and landmark papers › Surveys and taxonomies",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L65"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L66"
         }
       ],
       "id": "the-ai-hippocampus-a3d29fcc"
@@ -4179,9 +4197,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 161,
+          "line": 162,
           "section": "Courses and reference material › Reference material",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L161"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L162"
         }
       ],
       "id": "the-transmitter-5b18404b"
@@ -4311,9 +4329,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 108,
+          "line": 109,
           "section": "Evaluation benchmarks › Multimodal memory",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L108"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L109"
         }
       ],
       "id": "video-mme-d2c8a638"
@@ -4329,9 +4347,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 77,
+          "line": 78,
           "section": "Surveys and landmark papers › Landmark papers",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L77"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L78"
         },
         {
           "path": "papers/agentic-memory/README.md",
@@ -4359,9 +4377,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 135,
+          "line": 136,
           "section": "Storage and retrieval infrastructure › Vector retrieval",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L135"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L136"
         }
       ],
       "id": "weaviate-f6fd34c5"
@@ -4395,9 +4413,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 125,
+          "line": 126,
           "section": "Cognitive architectures and biological memory › Biological and psychological foundations",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L125"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L126"
         }
       ],
       "id": "where-are-memories-stored-817b26b1"
@@ -4503,9 +4521,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 163,
+          "line": 164,
           "section": "Courses and reference material › Reference material",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L163"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L164"
         }
       ],
       "id": "zettelkasten-overview-555c1e3d"
