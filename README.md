@@ -131,6 +131,7 @@ Evaluate a system against all three dimensions. A large context window is not, b
 ### Vector retrieval
 
 - [Chroma](https://github.com/chroma-core/chroma) - Open-source embedding database designed for application development.
+- [ChronoWeave](https://github.com/antofallea/ChronoWeave) - Zero-dependency Python vector index and stdio MCP server combining similarity, exponential recency, source-group-capped reliability, and corroboration with JSONL WAL persistence.
 - [Qdrant](https://github.com/qdrant/qdrant) - Vector search engine with payload filtering, written in Rust.
 - [Weaviate](https://github.com/weaviate/weaviate) - Vector database supporting vector, keyword, and hybrid search.
 - [Milvus](https://github.com/milvus-io/milvus) - Distributed vector database for similarity search at scale.

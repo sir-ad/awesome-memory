@@ -7,7 +7,7 @@
       "label": "Core map",
       "domain": "Cross-disciplinary",
       "sourcePath": "README.md",
-      "count": 80
+      "count": 81
     },
     {
       "key": "open-source-tools",
@@ -543,9 +543,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 162,
+          "line": 163,
           "section": "Courses and reference material › Reference material",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L162"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L163"
         },
         {
           "path": "papers/brain-memory/README.md",
@@ -657,9 +657,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 154,
+          "line": 155,
           "section": "Courses and reference material › Courses",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L154"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L155"
         }
       ],
       "id": "building-and-evaluating-advanced-rag-a2e28577"
@@ -675,9 +675,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 160,
+          "line": 161,
           "section": "Courses and reference material › Reference material",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L160"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L161"
         }
       ],
       "id": "building-llm-applications-for-production-122afe24"
@@ -735,6 +735,24 @@
         }
       ],
       "id": "chroma-709c53a3"
+    },
+    {
+      "name": "ChronoWeave",
+      "url": "https://github.com/antofallea/ChronoWeave",
+      "description": "Zero-dependency Python vector index and stdio MCP server combining similarity, exponential recency, source-group-capped reliability, and corroboration with JSONL WAL persistence.",
+      "collection": "core-map",
+      "collectionLabel": "Core map",
+      "domain": "Cross-disciplinary",
+      "kind": "Infrastructure",
+      "locations": [
+        {
+          "path": "README.md",
+          "line": 134,
+          "section": "Storage and retrieval infrastructure › Vector retrieval",
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L134"
+        }
+      ],
+      "id": "chronoweave-fdc89d42"
     },
     {
       "name": "CLARION",
@@ -861,9 +879,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 153,
+          "line": 154,
           "section": "Courses and reference material › Courses",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L153"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L154"
         }
       ],
       "id": "computational-neuroscience-4c00ce9d"
@@ -1029,9 +1047,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 138,
+          "line": 139,
           "section": "Storage and retrieval infrastructure › Vector retrieval",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L138"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L139"
         },
         {
           "path": "apps/open-source/README.md",
@@ -1053,9 +1071,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 145,
+          "line": 146,
           "section": "Storage and retrieval infrastructure › Graph retrieval",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L145"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L146"
         }
       ],
       "id": "falkordb-ef789c16"
@@ -1125,9 +1143,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 164,
+          "line": 165,
           "section": "Courses and reference material › Reference material",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L164"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L165"
         }
       ],
       "id": "forte-labs-1dbc4bc3"
@@ -1161,9 +1179,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 169,
+          "line": 170,
           "section": "Workshops",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L169"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L170"
         }
       ],
       "id": "from-rag-to-long-term-memory-e0e0857b"
@@ -1311,9 +1329,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 143,
+          "line": 144,
           "section": "Storage and retrieval infrastructure › Graph retrieval",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L143"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L144"
         }
       ],
       "id": "graphrag-11848063"
@@ -1659,9 +1677,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 155,
+          "line": 156,
           "section": "Courses and reference material › Courses",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L155"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L156"
         }
       ],
       "id": "introduction-to-langgraph-8c87a35b"
@@ -1713,9 +1731,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 168,
+          "line": 169,
           "section": "Workshops",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L168"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L169"
         }
       ],
       "id": "l2m2-aff4f869"
@@ -2025,9 +2043,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 159,
+          "line": 160,
           "section": "Courses and reference material › Reference material",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L159"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L160"
         },
         {
           "path": "papers/llm-memory/README.md",
@@ -2583,9 +2601,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 144,
+          "line": 145,
           "section": "Storage and retrieval infrastructure › Graph retrieval",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L144"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L145"
         }
       ],
       "id": "memgraph-779c3c2d"
@@ -2913,9 +2931,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 136,
+          "line": 137,
           "section": "Storage and retrieval infrastructure › Vector retrieval",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L136"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L137"
         },
         {
           "path": "apps/open-source/README.md",
@@ -2955,9 +2973,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 152,
+          "line": 153,
           "section": "Courses and reference material › Courses",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L152"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L153"
         },
         {
           "path": "papers/brain-memory/README.md",
@@ -2979,9 +2997,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 151,
+          "line": 152,
           "section": "Courses and reference material › Courses",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L151"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L152"
         },
         {
           "path": "papers/brain-memory/README.md",
@@ -3057,9 +3075,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 142,
+          "line": 143,
           "section": "Storage and retrieval infrastructure › Graph retrieval",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L142"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L143"
         }
       ],
       "id": "neo4j-571ef2d9"
@@ -3447,9 +3465,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 137,
+          "line": 138,
           "section": "Storage and retrieval infrastructure › Vector retrieval",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L137"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L138"
         },
         {
           "path": "apps/open-source/README.md",
@@ -3585,9 +3603,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 134,
+          "line": 135,
           "section": "Storage and retrieval infrastructure › Vector retrieval",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L134"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L135"
         }
       ],
       "id": "qdrant-97340b55"
@@ -4179,9 +4197,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 161,
+          "line": 162,
           "section": "Courses and reference material › Reference material",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L161"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L162"
         }
       ],
       "id": "the-transmitter-5b18404b"
@@ -4359,9 +4377,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 135,
+          "line": 136,
           "section": "Storage and retrieval infrastructure › Vector retrieval",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L135"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L136"
         }
       ],
       "id": "weaviate-f6fd34c5"
@@ -4503,9 +4521,9 @@
       "locations": [
         {
           "path": "README.md",
-          "line": 163,
+          "line": 164,
           "section": "Courses and reference material › Reference material",
-          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L163"
+          "url": "https://github.com/sir-ad/awesome-memory/blob/main/README.md#L164"
         }
       ],
       "id": "zettelkasten-overview-555c1e3d"
